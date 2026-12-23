@@ -45,11 +45,23 @@ Anything reachable over the internet needs HTTPS.
 Access tokens expire and refresh tokens rotate. If the server was rebuilt, its sessions were
 reset, or your password changed, sign out and sign in again.
 
+**Downloads don't start, and I'm not on Wi-Fi.**
+By design. An audiobook is hundreds of megabytes, so downloads wait for Wi-Fi unless you turn on
+**Settings › Downloads › Download over Cellular**. A download queued on cellular isn't lost — iOS
+holds it and starts it by itself once you're back on Wi-Fi. Streaming a book you press play on is
+never blocked by this setting.
+
 **Downloads stall or don't finish.**
 Transfers run on a background session and continue when the app is closed, but iOS schedules
 them at its own discretion — low battery, Low Power Mode, and poor connectivity all delay them.
-Downloads resume on their own; opening the app and staying on the Downloads screen usually
-prompts iOS to get on with it.
+A transfer that stops moving is restarted automatically, a few times, from wherever it stopped
+rather than from the beginning. If it gives up after that, the Downloads screen shows a Retry
+button.
+
+**"This book needs about X and only Y is free."**
+Narrata checks free space before it starts, so it can refuse a book that won't fit rather than
+filling the device and failing partway. Delete something — including downloads you've finished,
+via swipe on the Downloads screen — and try again.
 
 **Progress from offline listening didn't reach the server.**
 Offline progress is queued and synced on reconnect. Open the app while connected and give it a
@@ -75,8 +87,10 @@ Please include:
 
 ## Privacy
 
-Narrata collects nothing. Your credentials stay in the iOS Keychain and your listening data goes
-only to your own server. Full detail in the [privacy policy](privacy.md).
+Narrata collects nothing automatically. Your credentials stay in the iOS Keychain and your
+listening data goes only to your own server. Diagnostic reports are recorded on the device and
+are sent to the developer only if you choose to email them from the Diagnostics screen. Full
+detail in the [privacy policy](privacy.md).
 
 ## Contact
 
